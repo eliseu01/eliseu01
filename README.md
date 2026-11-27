@@ -11,12 +11,14 @@ serverless e interfaces web. Participo do AWS Student Builder Group da UNDB.
 | --- | --- | --- |
 | [manager](https://github.com/eliseu01/manager) | PWA pessoal de finanças, metas e rotinas, com assistente no WhatsApp e Open Finance | Next.js, Supabase, Deno, Pluggy |
 | [guerra-de-clusters](https://github.com/eliseu01/guerra-de-clusters) | Cabo de guerra serverless ao vivo, apresentado no AWS Student Builder Group (UNDB) | Lambda, API Gateway, DynamoDB, CloudFront |
+| [dashboard](https://github.com/eliseu01/dashboard) | Dashboard de previsão de vendas (BI), **vencedor** do desafio Pulse × Supermercado Mateus ([demo](https://pulseminds.vercel.app)) | React, Vite, TypeScript, ApexCharts |
 | [dotnet-estudo](https://github.com/eliseu01/dotnet-estudo) | Worker que consulta uma API a cada 3 min e grava no Postgres | C#, EF Core, Npgsql |
 
 ## Dados e análise
 
 - [extracao_de_dados](https://github.com/eliseu01/extracao_de_dados) · [house_price_prediction](https://github.com/eliseu01/house_price_prediction) — notebooks em Python
-- [desafio_varejo](https://github.com/eliseu01/desafio_varejo) · [desafio_varejo_pulse](https://github.com/eliseu01/desafio_varejo_pulse) · [work-up-connect](https://github.com/eliseu01/work-up-connect) — front-ends em TypeScript
+- [desafio_varejo_pulse](https://github.com/eliseu01/desafio_varejo_pulse) · [desafio_varejo](https://github.com/eliseu01/desafio_varejo) — desafio de varejo (Next.js e TypeScript)
+- [work-up-connect](https://github.com/eliseu01/work-up-connect) — aplicação web em React e TypeScript
 
 ## Stack
 
