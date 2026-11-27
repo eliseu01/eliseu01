@@ -1,34 +1,37 @@
-# Olá, eu sou o Eliseu 👋
+# Eliseu Coelho
 
-Estudante de Engenharia de Software (São Luís, MA) que constrói produtos de ponta a ponta: dados, back-end
-serverless e interfaces web. Participo do AWS Student Builder Group da UNDB.
+Software developer building **integrations and backend services** at [Mercado Eletrônico](https://www.me.com.br)
+(B2B procurement), and shipping **AI-assisted products** on the side. Software Engineering student in São Luís, Brazil.
 
-[LinkedIn](https://linkedin.com/in/eliseucoelhoo) · [Portfólio](https://eliseucoelho.vercel.app)
+[portfolio](https://eliseucoelho.vercel.app) · [linkedin](https://www.linkedin.com/in/eliseucoelhoo) · 🇧🇷 [leia em português](./README.pt-BR.md)
 
-## Em destaque
+### Now
 
-| Projeto | O que é | Stack |
-| --- | --- | --- |
-| [manager](https://github.com/eliseu01/manager) | PWA pessoal de finanças, metas e rotinas, com assistente no WhatsApp e Open Finance | Next.js, Supabase, Deno, Pluggy |
-| [guerra-de-clusters](https://github.com/eliseu01/guerra-de-clusters) | Cabo de guerra serverless ao vivo, apresentado no AWS Student Builder Group (UNDB) | Lambda, API Gateway, DynamoDB, CloudFront |
-| [dashboard](https://github.com/eliseu01/dashboard) | Dashboard de previsão de vendas (BI), **vencedor** do desafio Pulse × Supermercado Mateus ([demo](https://pulseminds.vercel.app)) | React, Vite, TypeScript, ApexCharts |
-| [dotnet-estudo](https://github.com/eliseu01/dotnet-estudo) | Worker que consulta uma API a cada 3 min e grava no Postgres | C#, EF Core, Npgsql |
+- **At work:** building a scheduled ERP connector for an integration platform (iPaaS): incremental pull by cursor,
+  a horizontally scalable scheduler (partition leases, heartbeats, jittered triggers) decoupled from queue workers,
+  shipped end to end from research and POC to UI and Kubernetes deploy. Stack: .NET, Clean Architecture + CQRS,
+  Kafka, MongoDB, Keycloak, Helm, OpenTelemetry.
+- **On the side:** building **Manager**, a personal finance and planning PWA with a WhatsApp assistant, developed
+  with a team of AI coding agents (spec → build → QA → security review).
+- **Community:** AWS Student Builder Group at UNDB.
 
-## Dados e análise
+### Selected work
 
-- [extracao_de_dados](https://github.com/eliseu01/extracao_de_dados) · [house_price_prediction](https://github.com/eliseu01/house_price_prediction) — notebooks em Python
-- [desafio_varejo_pulse](https://github.com/eliseu01/desafio_varejo_pulse) · [desafio_varejo](https://github.com/eliseu01/desafio_varejo) — desafio de varejo (Next.js e TypeScript)
-- [work-up-connect](https://github.com/eliseu01/work-up-connect) — aplicação web em React e TypeScript
+- **[Manager](https://github.com/eliseu01/manager)**: Next.js, Supabase, Open Finance and WhatsApp. Money is computed
+  deterministically in SQL and tested; AI only explains and prioritizes.
+- **[Guerra de Clusters](https://github.com/eliseu01/guerra-de-clusters)**: real-time serverless tug-of-war on
+  Lambda, API Gateway, DynamoDB and CloudFront, played live at an AWS Student Builder Group event.
+- **[Sales Forecast Dashboard](https://github.com/eliseu01/dashboard)**: BI dashboard, **winner** of the
+  Pulse × Supermercado Mateus challenge ([demo](https://pulseminds.vercel.app)).
+- **[dotnet-estudo](https://github.com/eliseu01/dotnet-estudo)**: C# background worker that syncs an external API
+  into Postgres with EF Core.
 
-## Stack
+### What I work with
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-E44C30?style=flat-square&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+.NET / C# · TypeScript · Node · Vue / Nuxt · React / Next.js · Kafka · RabbitMQ · MongoDB · PostgreSQL · SQL Server ·
+Keycloak · Docker · Kubernetes / Helm / ArgoCD · AWS · Supabase · OpenTelemetry · Claude Code + MCP
+
+### How I work
+
+Small, tested increments · business rules computed deterministically · idempotent consumers and observable
+integrations · AI agents for speed, humans for decisions.
