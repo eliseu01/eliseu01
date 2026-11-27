@@ -3,7 +3,7 @@
 Estudante de Engenharia de Software (São Luís, MA) que constrói produtos de ponta a ponta: dados, back-end
 serverless e interfaces web. Participo do AWS Student Builder Group da UNDB.
 
-[LinkedIn](https://linkedin.com/in/eliseucoelhoo) · [Portfólio](https://portifolio-tau-ten-84.vercel.app)
+[LinkedIn](https://linkedin.com/in/eliseucoelhoo) · [Portfólio](https://eliseucoelho.vercel.app)
 
 ## Em destaque
 
