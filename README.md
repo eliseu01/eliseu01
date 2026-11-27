@@ -17,7 +17,7 @@ Software developer building **integrations and backend services** at [Mercado El
 
 ### Selected work
 
-- **[Manager](https://github.com/eliseu01/manager)**: Next.js, Supabase, Open Finance and WhatsApp. Money is computed
+- **[Manager](https://eliseucoelho.vercel.app/en/projects/manager) (private repo)**: Next.js, Supabase, Open Finance and WhatsApp. Money is computed
   deterministically in SQL and tested; AI only explains and prioritizes.
 - **[Guerra de Clusters](https://github.com/eliseu01/guerra-de-clusters)**: real-time serverless tug-of-war on
   Lambda, API Gateway, DynamoDB and CloudFront, played live at an AWS Student Builder Group event.
