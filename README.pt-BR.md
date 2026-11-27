@@ -18,7 +18,7 @@ São Luís (MA).
 
 ### Projetos
 
-- **[Manager](https://github.com/eliseu01/manager)**: Next.js, Supabase, Open Finance e WhatsApp. Dinheiro é
+- **[Manager](https://eliseucoelho.vercel.app/projetos/manager) (repositório privado)**: Next.js, Supabase, Open Finance e WhatsApp. Dinheiro é
   calculado de forma determinística em SQL e testado; a IA só explica e prioriza.
 - **[Guerra de Clusters](https://github.com/eliseu01/guerra-de-clusters)**: cabo de guerra serverless em tempo real
   com Lambda, API Gateway, DynamoDB e CloudFront, jogado ao vivo num evento do AWS Student Builder Group.
