@@ -1,52 +1,32 @@
-# 👋 Hey, eu sou o Eliseu  
+# Olá, eu sou o Eliseu 👋
 
-🎯 Estudante de Engenharia de Software e apaixonado por **Dados**.  
-📊 Foco atual: **Data Science, Data Engineering e Analytics**.  
-🚀 Experiência prática em dashboards, hackathons e soluções orientadas a dados.  
+Estudante de Engenharia de Software (São Luís, MA) que constrói produtos de ponta a ponta: dados, back-end
+serverless e interfaces web. Participo do AWS Student Builder Group da UNDB.
 
----
+[LinkedIn](https://linkedin.com/in/eliseucoelhoo) · [Portfólio](https://portifolio-tau-ten-84.vercel.app)
 
-## 🔧 Tech Stack
+## Em destaque
 
-### 📊 Dados
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+| Projeto | O que é | Stack |
+| --- | --- | --- |
+| [manager](https://github.com/eliseu01/manager) | PWA pessoal de finanças, metas e rotinas, com assistente no WhatsApp e Open Finance | Next.js, Supabase, Deno, Pluggy |
+| [guerra-de-clusters](https://github.com/eliseu01/guerra-de-clusters) | Cabo de guerra serverless ao vivo, apresentado no AWS Student Builder Group (UNDB) | Lambda, API Gateway, DynamoDB, CloudFront |
+| [dotnet-estudo](https://github.com/eliseu01/dotnet-estudo) | Worker que consulta uma API a cada 3 min e grava no Postgres | C#, EF Core, Npgsql |
 
-### 🎨 Visualização de Dados
-![Matplotlib](https://img.shields.io/badge/Matplotlib-003B57?style=for-the-badge&logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-9C27B0?style=for-the-badge&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+## Dados e análise
 
-### 🌐 Outras ferramentas
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+- [extracao_de_dados](https://github.com/eliseu01/extracao_de_dados) · [house_price_prediction](https://github.com/eliseu01/house_price_prediction) — notebooks em Python
+- [desafio_varejo](https://github.com/eliseu01/desafio_varejo) · [desafio_varejo_pulse](https://github.com/eliseu01/desafio_varejo_pulse) · [work-up-connect](https://github.com/eliseu01/work-up-connect) — front-ends em TypeScript
 
----
+## Stack
 
-## 📊 GitHub Stats  
-
-![Eliseu's GitHub stats](https://github-readme-stats.vercel.app/api?username=eliseu01&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=eliseu01&layout=compact&theme=radical)  
-
----
-
-## 🚀 Projetos em Destaque  
-
-- [📊 Dashboard de Vendas](https://github.com/seu-usuario/dashboard-vendas) – React + Python + CSV real → métricas logísticas.  
-- [📈 Análise de Dados](https://github.com/seu-usuario/data-analysis) – Exploração de datasets públicos com Python + Pandas.  
-- [🤖 Projeto A.R.G.O](https://github.com/seu-usuario/argo) – Solução com drones autônomos e análise de dados geoespaciais (Hackathon).  
-
----
-
-## 🌍 Onde me encontrar  
-
-[![Linkedin Badge](https://img.shields.io/badge/-Eliseu%20Coelho-blue?style=for-the-badge&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/seu-linkedin/)](https://www.linkedin.com/in/seu-linkedin/)  
-[![Portfolio Badge](https://img.shields.io/badge/Portfólio-000?style=for-the-badge&logo=vercel&logoColor=white&link=https://eliseucoelho.com)](https://eliseucoelho.com)  
-
----
-⭐️ “Transformando dados em insights acionáveis.”  
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-E44C30?style=flat-square&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
