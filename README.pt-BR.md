@@ -27,6 +27,15 @@ São Luís (MA).
 - **[dotnet-estudo](https://github.com/eliseu01/dotnet-estudo)**: worker em C# que sincroniza uma API externa com o
   Postgres via EF Core.
 
+### Atividade recente
+
+<!-- recentes:inicio (gerado pelo workflow .github/workflows/recentes.yml; não edite à mão) -->
+- [portifolio](https://github.com/eliseu01/portifolio) · TypeScript · atualizado em nov. de 2026
+- [dotnet-estudo](https://github.com/eliseu01/dotnet-estudo) · C# · atualizado em ago. de 2026
+- [extracao_de_dados](https://github.com/eliseu01/extracao_de_dados) · Jupyter Notebook · atualizado em dez. de 2025
+- [work-up-connect](https://github.com/eliseu01/work-up-connect) · TypeScript · atualizado em out. de 2025
+<!-- recentes:fim -->
+
 ### Com o que trabalho
 
 .NET / C# · TypeScript · Node · Vue / Nuxt · React / Next.js · Kafka · RabbitMQ · MongoDB · PostgreSQL · SQL Server ·

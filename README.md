@@ -26,6 +26,15 @@ Software developer building **integrations and backend services** at [Mercado El
 - **[dotnet-estudo](https://github.com/eliseu01/dotnet-estudo)**: C# background worker that syncs an external API
   into Postgres with EF Core.
 
+### Recently active
+
+<!-- recentes:inicio (gerado pelo workflow .github/workflows/recentes.yml; não edite à mão) -->
+- [portifolio](https://github.com/eliseu01/portifolio) · TypeScript · updated Nov 2026
+- [dotnet-estudo](https://github.com/eliseu01/dotnet-estudo) · C# · updated Aug 2026
+- [extracao_de_dados](https://github.com/eliseu01/extracao_de_dados) · Jupyter Notebook · updated Dec 2025
+- [work-up-connect](https://github.com/eliseu01/work-up-connect) · TypeScript · updated Oct 2025
+<!-- recentes:fim -->
+
 ### What I work with
 
 .NET / C# · TypeScript · Node · Vue / Nuxt · React / Next.js · Kafka · RabbitMQ · MongoDB · PostgreSQL · SQL Server ·
