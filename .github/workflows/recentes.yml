@@ -1,0 +1,31 @@
+# Todo dia de manhã, atualiza a seção "Atividade recente" dos READMEs do perfil.
+# Diferente do portfólio (que abre PR para revisão), aqui o robô commita direto: o trecho é pequeno,
+# só lista repositórios públicos e não tem como quebrar nada. Só commita se algo mudou.
+name: Atividade recente
+on:
+  schedule:
+    - cron: "0 10 * * *" # todo dia, 07:00 em São Paulo
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node .github/scripts/recentes.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commitar se mudou
+        run: |
+          if git diff --quiet; then
+            echo "Nada mudou."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Perfil: atualiza atividade recente"
+          git push
