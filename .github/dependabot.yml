@@ -1,0 +1,10 @@
+# O Dependabot abre um PR por mês quando alguma action dos workflows ganha versão nova.
+# Assim avisos como "Node 20 descontinuado" viram um PR para revisar, em vez de serem descobertos no log.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    commit-message:
+      prefix: "CI"
