@@ -30,9 +30,9 @@ Software developer building **integrations and backend services** at [Mercado El
 
 <!-- recentes:inicio (gerado pelo workflow .github/workflows/recentes.yml; não edite à mão) -->
 - [portifolio](https://github.com/eliseu01/portifolio) · TypeScript · updated Nov 2026
+- [guerra-de-clusters](https://github.com/eliseu01/guerra-de-clusters) · JavaScript · updated Oct 2026
 - [dotnet-estudo](https://github.com/eliseu01/dotnet-estudo) · C# · updated Aug 2026
 - [extracao_de_dados](https://github.com/eliseu01/extracao_de_dados) · Jupyter Notebook · updated Dec 2025
-- [work-up-connect](https://github.com/eliseu01/work-up-connect) · TypeScript · updated Oct 2025
 <!-- recentes:fim -->
 
 ### What I work with
